@@ -19,7 +19,7 @@ Tegaki handwriting bundle for the Tullian display font (The Sanctuary).
 | `glyphData.json` | Raw stroke data, inlined into `tullian.js`. Kept for regeneration. |
 
 ```js
-import tullian from 'https://cdn.jsdelivr.net/gh/sunday-best/cdn@1.0.0/the-sanctuary/tullian/tullian.js';
+import tullian from 'https://cdn.jsdelivr.net/gh/sunday-best/cdn@1.1.0/the-sanctuary/tullian/tullian.js';
 ```
 
 ### Font limitations (verified against the bundle)
@@ -33,3 +33,9 @@ import tullian from 'https://cdn.jsdelivr.net/gh/sunday-best/cdn@1.0.0/the-sanct
 Regenerate at <https://gkurt.com/tegaki/studio/> (upload the `.ttf`). The studio
 emits a `.ts` file using import attributes; `tullian.js` here is the
 browser-native ESM conversion of that output.
+
+### Rendering settings
+
+Generated with **Euclidean** distance transform and **round** line caps. The studio
+ auto-detects `butt` caps for this font, which renders visible comb-tooth artifacts
+along every stroke edge. Always set caps to round when regenerating.
